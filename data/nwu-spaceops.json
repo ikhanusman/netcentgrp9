@@ -1,0 +1,979 @@
+{
+  "users": [
+    {
+      "id": "usr-admin",
+      "name": "Dr. Musa Garba",
+      "email": "m.garba@nwu.edu.ng",
+      "role": "admin",
+      "faculty": "Central Administration",
+      "department": "Academic Planning Unit",
+      "identifier": "NWU/APU/014"
+    },
+    {
+      "id": "usr-lect-1",
+      "name": "Prof. Aisha Sani",
+      "email": "a.sani@nwu.edu.ng",
+      "role": "lecturer",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "identifier": "NWU/CSC/003"
+    },
+    {
+      "id": "usr-lect-2",
+      "name": "Dr. Ibrahim Musa",
+      "email": "i.musa@nwu.edu.ng",
+      "role": "lecturer",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "identifier": "NWU/CSC/019"
+    },
+    {
+      "id": "usr-lect-3",
+      "name": "Dr. Bello Shehu",
+      "email": "b.shehu@nwu.edu.ng",
+      "role": "lecturer",
+      "faculty": "Faculty of Social & Management Sciences",
+      "department": "Economics",
+      "identifier": "NWU/SMS/011"
+    },
+    {
+      "id": "usr-student",
+      "name": "Zainab Abdullahi",
+      "email": "z.abdullahi@student.nwu.edu.ng",
+      "role": "student",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "identifier": "UG22/CSC/1042"
+    }
+  ],
+  "rooms": [
+    {
+      "id": "rm-ms-theatre",
+      "code": "MS-THEATRE",
+      "name": "Muhammadu Sanusi Lecture Theatre",
+      "campus": "Main Campus",
+      "building": "Central Academic Core",
+      "faculty": "University Wide",
+      "floor": "Ground Floor",
+      "capacity": 450,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Dual Projectors",
+        "PA System",
+        "Air Conditioning",
+        "Generator Backup",
+        "Tiered Seating"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-comp-lt1",
+      "code": "COMP-LT1",
+      "name": "Computing Lecture Theatre 1",
+      "campus": "Main Campus",
+      "building": "Faculty of Computing Block",
+      "faculty": "Faculty of Computing",
+      "floor": "1st Floor",
+      "capacity": 180,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Projector",
+        "PA System",
+        "Air Conditioning",
+        "High-Speed Wi-Fi"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-comp-lab1",
+      "code": "COMP-LAB1",
+      "name": "Software Engineering Lab",
+      "campus": "Main Campus",
+      "building": "Faculty of Computing Block",
+      "faculty": "Faculty of Computing",
+      "floor": "2nd Floor",
+      "capacity": 60,
+      "roomType": "Laboratory",
+      "equipment": [
+        "60 Workstations",
+        "Smartboard",
+        "Air Conditioning",
+        "Fiber LAN",
+        "Generator Backup"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-comp-lab2",
+      "code": "COMP-LAB2",
+      "name": "AI & Networking Lab",
+      "campus": "Main Campus",
+      "building": "Faculty of Computing Block",
+      "faculty": "Faculty of Computing",
+      "floor": "2nd Floor",
+      "capacity": 45,
+      "roomType": "Laboratory",
+      "equipment": [
+        "45 Workstations",
+        "Projector",
+        "Air Conditioning",
+        "Fiber LAN"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-comp-sr1",
+      "code": "COMP-SR1",
+      "name": "Computing Seminar Room 1",
+      "campus": "Main Campus",
+      "building": "Faculty of Computing Block",
+      "faculty": "Faculty of Computing",
+      "floor": "1st Floor",
+      "capacity": 40,
+      "roomType": "Seminar Room",
+      "equipment": [
+        "Smartboard",
+        "Air Conditioning",
+        "Conference Audio"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-sci-lt1",
+      "code": "SCI-LT1",
+      "name": "Science Complex Theatre 1",
+      "campus": "Main Campus",
+      "building": "Faculty of Science Complex",
+      "faculty": "Faculty of Science",
+      "floor": "Ground Floor",
+      "capacity": 250,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Projector",
+        "PA System",
+        "Air Conditioning",
+        "Generator Backup"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-sci-lt2",
+      "code": "SCI-LT2",
+      "name": "Science Complex Theatre 2",
+      "campus": "Main Campus",
+      "building": "Faculty of Science Complex",
+      "faculty": "Faculty of Science",
+      "floor": "1st Floor",
+      "capacity": 180,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Projector",
+        "PA System",
+        "Air Conditioning"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-sci-chem",
+      "code": "SCI-CHEM",
+      "name": "Organic & Analytical Chem Lab",
+      "campus": "Main Campus",
+      "building": "Faculty of Science Complex",
+      "faculty": "Faculty of Science",
+      "floor": "Ground Floor",
+      "capacity": 65,
+      "roomType": "Laboratory",
+      "equipment": [
+        "Lab Benches",
+        "Fume Hoods",
+        "Emergency Shower",
+        "Whiteboard"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-edu-lr1",
+      "code": "EDU-LR1",
+      "name": "Education Lecture Hall 1",
+      "campus": "Main Campus",
+      "building": "Faculty of Education Block",
+      "faculty": "Faculty of Education",
+      "floor": "Ground Floor",
+      "capacity": 120,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "Ceiling Fans",
+        "PA System"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-edu-lr2",
+      "code": "EDU-LR2",
+      "name": "Education Lecture Hall 2",
+      "campus": "Main Campus",
+      "building": "Faculty of Education Block",
+      "faculty": "Faculty of Education",
+      "floor": "1st Floor",
+      "capacity": 90,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "Air Conditioning"
+      ],
+      "status": "maintenance",
+      "maintenanceNote": "AC compressor and ceiling projector mount servicing in progress."
+    },
+    {
+      "id": "rm-chs-lt1",
+      "code": "CHS-LT1",
+      "name": "College of Health Sciences LT 1",
+      "campus": "Main Campus",
+      "building": "College of Health Sciences",
+      "faculty": "College of Health Sciences",
+      "floor": "Ground Floor",
+      "capacity": 200,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Medical AV System",
+        "Dual Projectors",
+        "Air Conditioning",
+        "Generator Backup"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-hafiz-aud",
+      "code": "HAFIZ-AUD",
+      "name": "Prof. Hafiz Abubakar Auditorium",
+      "campus": "City Campus",
+      "building": "City Campus Main Complex",
+      "faculty": "University Wide",
+      "floor": "Ground Floor",
+      "capacity": 350,
+      "roomType": "Auditorium",
+      "equipment": [
+        "Stage Lighting",
+        "PA System",
+        "Dual Projectors",
+        "Air Conditioning",
+        "Generator Backup"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-hum-lr1",
+      "code": "HUM-LR1",
+      "name": "Humanities Lecture Room 1",
+      "campus": "City Campus",
+      "building": "Faculty of Humanities Block",
+      "faculty": "Faculty of Humanities",
+      "floor": "Ground Floor",
+      "capacity": 110,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "Air Conditioning"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-hum-lr2",
+      "code": "HUM-LR2",
+      "name": "Humanities Lecture Room 2",
+      "campus": "City Campus",
+      "building": "Faculty of Humanities Block",
+      "faculty": "Faculty of Humanities",
+      "floor": "1st Floor",
+      "capacity": 85,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Whiteboard",
+        "Ceiling Fans",
+        "PA System"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-sms-lt1",
+      "code": "SMS-LT1",
+      "name": "Social Sciences Theatre 1",
+      "campus": "City Campus",
+      "building": "Social & Management Block",
+      "faculty": "Faculty of Social & Management Sciences",
+      "floor": "Ground Floor",
+      "capacity": 220,
+      "roomType": "Lecture Theatre",
+      "equipment": [
+        "Projector",
+        "PA System",
+        "Air Conditioning",
+        "Generator Backup"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-sms-lr2",
+      "code": "SMS-LR2",
+      "name": "Management Lecture Room 2",
+      "campus": "City Campus",
+      "building": "Social & Management Block",
+      "faculty": "Faculty of Social & Management Sciences",
+      "floor": "1st Floor",
+      "capacity": 100,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "Air Conditioning"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-law-moot",
+      "code": "LAW-MOOT",
+      "name": "Moot Court & Law Hall",
+      "campus": "City Campus",
+      "building": "Faculty of Law Building",
+      "faculty": "Faculty of Law",
+      "floor": "Ground Floor",
+      "capacity": 120,
+      "roomType": "Moot Court",
+      "equipment": [
+        "Moot Bench",
+        "Recording Rig",
+        "PA System",
+        "Air Conditioning"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    },
+    {
+      "id": "rm-law-lr1",
+      "code": "LAW-LR1",
+      "name": "Law Lecture Room 1",
+      "campus": "City Campus",
+      "building": "Faculty of Law Building",
+      "faculty": "Faculty of Law",
+      "floor": "1st Floor",
+      "capacity": 80,
+      "roomType": "Lecture Room",
+      "equipment": [
+        "Projector",
+        "Whiteboard",
+        "Air Conditioning"
+      ],
+      "status": "operational",
+      "maintenanceNote": null
+    }
+  ],
+  "courses": [
+    {
+      "id": "crs-mth101",
+      "code": "MTH 101",
+      "title": "Elementary Mathematics I",
+      "faculty": "Faculty of Science",
+      "department": "Mathematics",
+      "level": 100,
+      "enrolledStudents": 380,
+      "lecturerName": "Dr. Sani Abdullahi",
+      "lecturerId": "lect-sani",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-csc201",
+      "code": "CSC 201",
+      "title": "Data Structures & Algorithms",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "level": 200,
+      "enrolledStudents": 165,
+      "lecturerName": "Mal. Yusuf Bello",
+      "lecturerId": "lect-yusuf",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-csc301",
+      "code": "CSC 301",
+      "title": "Operating Systems",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "level": 300,
+      "enrolledStudents": 145,
+      "lecturerName": "Dr. Ibrahim Musa",
+      "lecturerId": "usr-lect-2",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-csc305",
+      "code": "CSC 305",
+      "title": "Systems Programming Lab",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "level": 300,
+      "enrolledStudents": 54,
+      "lecturerName": "Dr. Ibrahim Musa",
+      "lecturerId": "usr-lect-2",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-csc405",
+      "code": "CSC 405",
+      "title": "Software Engineering II",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "level": 400,
+      "enrolledStudents": 120,
+      "lecturerName": "Prof. Aisha Sani",
+      "lecturerId": "usr-lect-1",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-gst201",
+      "code": "GST 201",
+      "title": "Nigerian Peoples & Culture",
+      "faculty": "Faculty of Social & Management Sciences",
+      "department": "General Studies",
+      "level": 200,
+      "enrolledStudents": 205,
+      "lecturerName": "Prof. Aisha Sani",
+      "lecturerId": "usr-lect-1",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-chm204",
+      "code": "CHM 204",
+      "title": "Organic Chemistry Practical",
+      "faculty": "Faculty of Science",
+      "department": "Chemistry",
+      "level": 200,
+      "enrolledStudents": 58,
+      "lecturerName": "Dr. Fatima Usman",
+      "lecturerId": "lect-fatima",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-phy102",
+      "code": "PHY 102",
+      "title": "General Physics II",
+      "faculty": "Faculty of Science",
+      "department": "Physics",
+      "level": 100,
+      "enrolledStudents": 225,
+      "lecturerName": "Dr. Aminu Yakubu",
+      "lecturerId": "lect-aminu",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-ana201",
+      "code": "ANA 201",
+      "title": "Gross Anatomy of Thorax & Abdomen",
+      "faculty": "College of Health Sciences",
+      "department": "Anatomy",
+      "level": 200,
+      "enrolledStudents": 185,
+      "lecturerName": "Dr. Kabiru Tijjani",
+      "lecturerId": "lect-kabiru",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-edu205",
+      "code": "EDU 205",
+      "title": "Curriculum & Instruction",
+      "faculty": "Faculty of Education",
+      "department": "Educational Foundations",
+      "level": 200,
+      "enrolledStudents": 82,
+      "lecturerName": "Dr. Zainab Kutama",
+      "lecturerId": "lect-zainab",
+      "campusPreference": "Main Campus"
+    },
+    {
+      "id": "crs-eng202",
+      "code": "ENG 202",
+      "title": "Modern African Literature",
+      "faculty": "Faculty of Humanities",
+      "department": "English & Literary Studies",
+      "level": 200,
+      "enrolledStudents": 96,
+      "lecturerName": "Dr. Hauwa Lawan",
+      "lecturerId": "lect-hauwa",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-his301",
+      "code": "HIS 301",
+      "title": "History of the Sokoto Caliphate",
+      "faculty": "Faculty of Humanities",
+      "department": "History & International Studies",
+      "level": 300,
+      "enrolledStudents": 78,
+      "lecturerName": "Prof. Abubakar Danladi",
+      "lecturerId": "lect-danladi",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-eco301",
+      "code": "ECO 301",
+      "title": "Intermediate Microeconomics",
+      "faculty": "Faculty of Social & Management Sciences",
+      "department": "Economics",
+      "level": 300,
+      "enrolledStudents": 195,
+      "lecturerName": "Dr. Bello Shehu",
+      "lecturerId": "usr-lect-3",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-acc202",
+      "code": "ACC 202",
+      "title": "Financial Accounting II",
+      "faculty": "Faculty of Social & Management Sciences",
+      "department": "Accounting",
+      "level": 200,
+      "enrolledStudents": 92,
+      "lecturerName": "Mal. Sadiq Haruna",
+      "lecturerId": "lect-sadiq",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-law304",
+      "code": "LAW 304",
+      "title": "Constitutional Law & Moot Practice",
+      "faculty": "Faculty of Law",
+      "department": "Public Law",
+      "level": 300,
+      "enrolledStudents": 108,
+      "lecturerName": "Barr. Aminu Danjuma",
+      "lecturerId": "lect-danjuma",
+      "campusPreference": "City Campus"
+    },
+    {
+      "id": "crs-csc412",
+      "code": "CSC 412",
+      "title": "Machine Learning Seminar",
+      "faculty": "Faculty of Computing",
+      "department": "Computer Science",
+      "level": 400,
+      "enrolledStudents": 38,
+      "lecturerName": "Prof. Aisha Sani",
+      "lecturerId": "usr-lect-1",
+      "campusPreference": "Main Campus"
+    }
+  ],
+  "allocations": [
+    {
+      "id": "alc-1",
+      "courseId": "crs-mth101",
+      "roomId": "rm-ms-theatre",
+      "dayOfWeek": "Mon",
+      "startHour": 8,
+      "endHour": 10,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-2",
+      "courseId": "crs-csc301",
+      "roomId": "rm-comp-lt1",
+      "dayOfWeek": "Mon",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-3",
+      "courseId": "crs-csc201",
+      "roomId": "rm-comp-lt1",
+      "dayOfWeek": "Mon",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-4",
+      "courseId": "crs-eng202",
+      "roomId": "rm-hum-lr1",
+      "dayOfWeek": "Mon",
+      "startHour": 9,
+      "endHour": 11,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-5",
+      "courseId": "crs-eco301",
+      "roomId": "rm-sms-lt1",
+      "dayOfWeek": "Mon",
+      "startHour": 12,
+      "endHour": 14,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-6",
+      "courseId": "crs-csc305",
+      "roomId": "rm-comp-lab1",
+      "dayOfWeek": "Mon",
+      "startHour": 14,
+      "endHour": 16,
+      "sessionType": "Lab Practical",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-7",
+      "courseId": "crs-phy102",
+      "roomId": "rm-sci-lt1",
+      "dayOfWeek": "Tue",
+      "startHour": 8,
+      "endHour": 10,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-8",
+      "courseId": "crs-ana201",
+      "roomId": "rm-edu-lr1",
+      "dayOfWeek": "Tue",
+      "startHour": 9,
+      "endHour": 11,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-9",
+      "courseId": "crs-law304",
+      "roomId": "rm-law-moot",
+      "dayOfWeek": "Tue",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-10",
+      "courseId": "crs-chm204",
+      "roomId": "rm-sci-chem",
+      "dayOfWeek": "Tue",
+      "startHour": 13,
+      "endHour": 16,
+      "sessionType": "Lab Practical",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-11",
+      "courseId": "crs-acc202",
+      "roomId": "rm-sms-lr2",
+      "dayOfWeek": "Tue",
+      "startHour": 14,
+      "endHour": 16,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-12",
+      "courseId": "crs-mth101",
+      "roomId": "rm-ms-theatre",
+      "dayOfWeek": "Wed",
+      "startHour": 8,
+      "endHour": 10,
+      "sessionType": "Tutorial",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-13",
+      "courseId": "crs-csc405",
+      "roomId": "rm-comp-lt1",
+      "dayOfWeek": "Wed",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-14",
+      "courseId": "crs-gst201",
+      "roomId": "rm-sms-lt1",
+      "dayOfWeek": "Wed",
+      "startHour": 13,
+      "endHour": 15,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-15",
+      "courseId": "crs-his301",
+      "roomId": "rm-hum-lr2",
+      "dayOfWeek": "Wed",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-16",
+      "courseId": "crs-csc412",
+      "roomId": "rm-comp-lab2",
+      "dayOfWeek": "Wed",
+      "startHour": 15,
+      "endHour": 17,
+      "sessionType": "Lab Practical",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-17",
+      "courseId": "crs-csc201",
+      "roomId": "rm-sci-lt2",
+      "dayOfWeek": "Thu",
+      "startHour": 8,
+      "endHour": 10,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-18",
+      "courseId": "crs-edu205",
+      "roomId": "rm-edu-lr2",
+      "dayOfWeek": "Thu",
+      "startHour": 11,
+      "endHour": 13,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-19",
+      "courseId": "crs-ana201",
+      "roomId": "rm-chs-lt1",
+      "dayOfWeek": "Thu",
+      "startHour": 10,
+      "endHour": 12,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-20",
+      "courseId": "crs-eco301",
+      "roomId": "rm-hafiz-aud",
+      "dayOfWeek": "Thu",
+      "startHour": 14,
+      "endHour": 16,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-21",
+      "courseId": "crs-csc301",
+      "roomId": "rm-comp-lt1",
+      "dayOfWeek": "Fri",
+      "startHour": 8,
+      "endHour": 10,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-22",
+      "courseId": "crs-law304",
+      "roomId": "rm-law-moot",
+      "dayOfWeek": "Fri",
+      "startHour": 9,
+      "endHour": 11,
+      "sessionType": "Tutorial",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-23",
+      "courseId": "crs-eng202",
+      "roomId": "rm-hum-lr1",
+      "dayOfWeek": "Fri",
+      "startHour": 15,
+      "endHour": 17,
+      "sessionType": "Tutorial",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-24",
+      "courseId": "crs-phy102",
+      "roomId": "rm-sci-lt1",
+      "dayOfWeek": "Sat",
+      "startHour": 9,
+      "endHour": 11,
+      "sessionType": "Examination",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    },
+    {
+      "id": "alc-25",
+      "courseId": "crs-csc412",
+      "roomId": "rm-comp-sr1",
+      "dayOfWeek": "Sat",
+      "startHour": 11,
+      "endHour": 13,
+      "sessionType": "Lecture",
+      "semester": "2025/2026 Harmattan",
+      "createdBy": "usr-admin"
+    }
+  ],
+  "bookingRequests": [
+    {
+      "id": "req-1",
+      "requesterId": "usr-lect-1",
+      "requesterName": "Prof. Aisha Sani",
+      "department": "Computer Science",
+      "roomId": "rm-comp-sr1",
+      "title": "400L Final Year Project Proposal Defense",
+      "purpose": "Departmental Defense",
+      "dayOfWeek": "Thu",
+      "dateLabel": "Thu, Dec 3",
+      "startHour": 14,
+      "endHour": 17,
+      "expectedAttendees": 36,
+      "status": "pending",
+      "reviewerNote": null,
+      "createdAt": "2026-11-28T09:15:00Z"
+    },
+    {
+      "id": "req-2",
+      "requesterId": "usr-lect-3",
+      "requesterName": "Dr. Bello Shehu",
+      "department": "Economics",
+      "roomId": "rm-hafiz-aud",
+      "title": "Kano State Fiscal Policy Public Lecture",
+      "purpose": "Faculty Event",
+      "dayOfWeek": "Wed",
+      "dateLabel": "Wed, Dec 2",
+      "startHour": 14,
+      "endHour": 16,
+      "expectedAttendees": 280,
+      "status": "pending",
+      "reviewerNote": null,
+      "createdAt": "2026-11-28T11:40:00Z"
+    },
+    {
+      "id": "req-3",
+      "requesterId": "usr-lect-2",
+      "requesterName": "Dr. Ibrahim Musa",
+      "department": "Computer Science",
+      "roomId": "rm-comp-lt1",
+      "title": "CSC 301 Makeup Lecture (Kernel Threads)",
+      "purpose": "Makeup Lecture",
+      "dayOfWeek": "Mon",
+      "dateLabel": "Mon, Nov 30",
+      "startHour": 10,
+      "endHour": 12,
+      "expectedAttendees": 145,
+      "status": "pending",
+      "reviewerNote": null,
+      "createdAt": "2026-11-29T07:50:00Z"
+    },
+    {
+      "id": "req-4",
+      "requesterId": "usr-lect-3",
+      "requesterName": "Dr. Bello Shehu",
+      "department": "Economics",
+      "roomId": "rm-sms-lr2",
+      "title": "Econometrics Software Workshop",
+      "purpose": "Seminar",
+      "dayOfWeek": "Fri",
+      "dateLabel": "Fri, Dec 4",
+      "startHour": 9,
+      "endHour": 11,
+      "expectedAttendees": 75,
+      "status": "approved",
+      "reviewerNote": "Approved by Academic Planning Unit.",
+      "createdAt": "2026-11-29T10:20:00Z"
+    },
+    {
+      "id": "req-5",
+      "requesterId": "usr-lect-1",
+      "requesterName": "Prof. Aisha Sani",
+      "department": "Computer Science",
+      "roomId": "rm-comp-lab1",
+      "title": "ACM ICPC Campus Qualifier Practice",
+      "purpose": "Seminar",
+      "dayOfWeek": "Sat",
+      "dateLabel": "Sat, Dec 5",
+      "startHour": 10,
+      "endHour": 13,
+      "expectedAttendees": 48,
+      "status": "approved",
+      "reviewerNote": "Approved. Lab technician notified to keep fiber link active.",
+      "createdAt": "2026-11-26T15:00:00Z"
+    }
+  ],
+  "roomIssues": [
+    {
+      "id": "iss-1",
+      "roomId": "rm-edu-lr2",
+      "reportedBy": "Dr. Zainab Kutama",
+      "category": "Air Conditioning",
+      "description": "Primary split AC unit tripping breaker and ceiling projector mount is loose.",
+      "severity": "high",
+      "status": "open",
+      "createdAt": "2026-11-27T13:20:00Z"
+    },
+    {
+      "id": "iss-2",
+      "roomId": "rm-sms-lt1",
+      "reportedBy": "Dr. Bello Shehu",
+      "category": "Audio / PA",
+      "description": "Cordless lectern microphone produces intermittent static at high volume.",
+      "severity": "medium",
+      "status": "open",
+      "createdAt": "2026-11-28T16:10:00Z"
+    },
+    {
+      "id": "iss-3",
+      "roomId": "rm-comp-lt1",
+      "reportedBy": "Prof. Aisha Sani",
+      "category": "Projector",
+      "description": "HDMI wall plate replaced and tested with USB-C adapter.",
+      "severity": "low",
+      "status": "resolved",
+      "createdAt": "2026-11-25T10:05:00Z"
+    }
+  ]
+}
