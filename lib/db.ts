@@ -10,7 +10,10 @@ import type {
   User,
 } from "./types";
 
-const DATA_DIR = path.join(process.cwd(), "data");
+// Serverless hosts (Vercel) only allow writes under /tmp. Locally, persist in ./data.
+const DATA_DIR = process.env.VERCEL
+  ? path.join("/tmp", "nwu-spaceops")
+  : path.join(process.cwd(), "data");
 const STORE_PATH = path.join(DATA_DIR, "nwu-spaceops.json");
 
 function readStore(): SpaceOpsStore {
