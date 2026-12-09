@@ -135,11 +135,7 @@
       "floor": "1st Floor",
       "capacity": 40,
       "roomType": "Seminar Room",
-      "equipment": [
-        "Smartboard",
-        "Air Conditioning",
-        "Conference Audio"
-      ],
+      "equipment": ["Smartboard", "Air Conditioning", "Conference Audio"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -172,11 +168,7 @@
       "floor": "1st Floor",
       "capacity": 180,
       "roomType": "Lecture Theatre",
-      "equipment": [
-        "Projector",
-        "PA System",
-        "Air Conditioning"
-      ],
+      "equipment": ["Projector", "PA System", "Air Conditioning"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -209,12 +201,7 @@
       "floor": "Ground Floor",
       "capacity": 120,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Projector",
-        "Whiteboard",
-        "Ceiling Fans",
-        "PA System"
-      ],
+      "equipment": ["Projector", "Whiteboard", "Ceiling Fans", "PA System"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -228,11 +215,7 @@
       "floor": "1st Floor",
       "capacity": 90,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Projector",
-        "Whiteboard",
-        "Air Conditioning"
-      ],
+      "equipment": ["Projector", "Whiteboard", "Air Conditioning"],
       "status": "maintenance",
       "maintenanceNote": "AC compressor and ceiling projector mount servicing in progress."
     },
@@ -285,11 +268,7 @@
       "floor": "Ground Floor",
       "capacity": 110,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Projector",
-        "Whiteboard",
-        "Air Conditioning"
-      ],
+      "equipment": ["Projector", "Whiteboard", "Air Conditioning"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -303,11 +282,7 @@
       "floor": "1st Floor",
       "capacity": 85,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Whiteboard",
-        "Ceiling Fans",
-        "PA System"
-      ],
+      "equipment": ["Whiteboard", "Ceiling Fans", "PA System"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -340,11 +315,7 @@
       "floor": "1st Floor",
       "capacity": 100,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Projector",
-        "Whiteboard",
-        "Air Conditioning"
-      ],
+      "equipment": ["Projector", "Whiteboard", "Air Conditioning"],
       "status": "operational",
       "maintenanceNote": null
     },
@@ -377,11 +348,7 @@
       "floor": "1st Floor",
       "capacity": 80,
       "roomType": "Lecture Room",
-      "equipment": [
-        "Projector",
-        "Whiteboard",
-        "Air Conditioning"
-      ],
+      "equipment": ["Projector", "Whiteboard", "Air Conditioning"],
       "status": "operational",
       "maintenanceNote": null
     }
@@ -825,7 +792,7 @@
     },
     {
       "id": "alc-23",
-      "courseId": "crs-eng202",
+      "courseId": "crs-eng2202",
       "roomId": "rm-hum-lr1",
       "dayOfWeek": "Fri",
       "startHour": 15,
@@ -836,7 +803,7 @@
     },
     {
       "id": "alc-24",
-      "courseId": "crs-phy102",
+      "courseId": "crs-phy1102",
       "roomId": "rm-sci-lt1",
       "dayOfWeek": "Sat",
       "startHour": 9,
